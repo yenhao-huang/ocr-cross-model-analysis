@@ -3,5 +3,6 @@ deprecated
 data/*
 lib/__pycache__
 results/*
+.env
 
 !.gitkeep

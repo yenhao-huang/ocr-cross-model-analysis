@@ -1,0 +1,7 @@
+.claude
+deprecated
+data/*
+lib/__pycache__
+results/*
+
+!.gitkeep

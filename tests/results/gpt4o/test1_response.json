@@ -1,0 +1,37 @@
+{
+  "id": "gen-1764485156-MCjC5Ks6WlFFEXAx7uY0",
+  "provider": "OpenAI",
+  "model": "openai/gpt-4o",
+  "object": "chat.completion",
+  "created": 1764485156,
+  "choices": [
+    {
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "```\n正本\n\n內政部 函\n機關地址：10017臺北市中正區徐州路5號\n聯 絡 人：游子煙\n電話：(02)2356-5919\n傳真：(02)2356-6217\n電子信箱：moil679@moi.gov.tw\n\n臺北市大同區承德路1段70之1號12樓\n受文者：民國黨\n發文日期：中華民國104年3月13日\n發文字號：台內民字第1040031951號\n速別：普通件\n密等及解密條件或保密期限：\n附件：\n\n主旨：貴黨報請備案成立政黨1案，符合人民團體法規定，爰依\n          該法第46條第1項規定予以備案，並發給證書及圖記，\n          請 查照。\n\n說明：\n一、復貴黨104年2月17日政黨備案申請書。\n\n二、請於文到後2週內，持本函至本部領取政黨證書及圖記\n    （圖記工本費新臺幣1,500元），並請於圖記啟用後將啟\n    用日期及印模報部備查。\n\n正本：民國黨\n副本：\n\n                                              部長 陳威仁\n\n                                                  第1頁,共1頁\n```",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "system_fingerprint": "fp_cbf1785567",
+  "usage": {
+    "prompt_tokens": 1272,
+    "completion_tokens": 331,
+    "total_tokens": 1603,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  }
+}

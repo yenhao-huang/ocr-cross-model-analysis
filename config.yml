@@ -1,0 +1,35 @@
+﻿# OCR Configuration
+
+# Model name - choose from: gemini, gpt4o, gpt51, nvnemotron, qwen
+model_name: gpt4o
+
+# Image files to process
+images:
+  - data/hard_split/3
+
+
+
+
+
+
+
+
+
+
+
+
+# OCR prompt (optional, will use default if not specified)
+prompt: |
+  你是一個 OCR 文字辨識系統專家。
+  請從圖片中提取所有可見文字，並用繁體中文輸出。
+
+  要求：
+  1. 請完整輸出所有文字，不要省略。
+  2. 不要臆測，不要生成不存在的文字。
+  3. 請保留原本的段落結構與換行。
+  4. 若圖片包含數字、日期、姓名、地址或法規名稱，請原樣保留。
+  5. 若是表格，請以純文字方式還原表格內容，每欄以 tab（\t）或空格分隔。
+  6. 若有無法辨識的文字，請標註 [?]。
+
+# Output format extension
+output_format: txt
